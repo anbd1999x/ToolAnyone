@@ -1,0 +1,761 @@
+<table
+  class="min-w-full table-fixed divide-y divide-gray-300 dark:divide-gray-700"
+>
+  <thead
+    class="sticky top-0 bg-white dark:bg-neutral-900 after:absolute after:bottom-0 after:w-full after:h-[1px] after:bg-neutral-200 after:dark:bg-neutral-600 z-10"
+  >
+    <tr class="">
+      <!---->
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <span>Relay Fingerprint</span>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <span>Nickname</span>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <span>Running</span>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <span>Observed Bandwidth</span>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <div data-v-edae85ed="" class="flex gap-1 items-center">
+          <span data-v-edae85ed="">Previous Distribution</span>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-0"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div data-v-edae85ed="">
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <div data-v-edae85ed="" class="flex gap-1 items-center">
+          <span data-v-edae85ed="">Lock Status</span>
+          <div data-v-edae85ed="" class="relative inline-flex">
+            <svg
+              data-v-698fb3e5=""
+              data-v-edae85ed=""
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              aria-hidden="true"
+              role="img"
+              class="icon h-4"
+              width="1em"
+              height="1em"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+              ></path></svg
+            ><!---->
+          </div>
+        </div>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <div data-v-edae85ed="" class="relative flex gap-1 items-center">
+          <span data-v-edae85ed="">Registration Status</span>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-2"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div data-v-edae85ed="">
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </th>
+      <th
+        scope="col"
+        class="text-left rtl:text-right p-2 text-neutral-600 dark:text-neutral-300 font-normal text-sm"
+      >
+        <span></span>
+      </th>
+    </tr>
+    <!---->
+  </thead>
+  <tbody class="divide-y divide-neutral-200 dark:divide-neutral-800">
+    <tr class="">
+      <!---->
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <span data-v-edae85ed="" class="monospace"
+          >621ED6A23212A58C1AD2E3F6828D65A78E71AFF8</span
+        >
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        -
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="flex items-center">
+          <span data-v-edae85ed="">-</span>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div
+          data-v-edae85ed=""
+          class="animate-pulse bg-gray-100 dark:bg-gray-800 rounded-md w-[6rem] h-8"
+        ></div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="relative flex gap-1 items-center">
+          <div data-v-edae85ed="">
+            <span data-v-edae85ed="">-</span
+            ><span
+              data-v-edae85ed=""
+              class="font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r dark:from-cyan-300 dark:to-cyan-600 from-cyan-500 to-cyan-600 text-[9px] leading-tight ml-1"
+              >$ANYONE</span
+            >
+          </div>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-4"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div
+                data-v-edae85ed=""
+                class="-mt-6 cursor-context-menu hover:text-[#24adc3]"
+              >
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="text-orange-600 dark:text-orange-500">
+          <svg
+            data-v-698fb3e5=""
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            aria-hidden="true"
+            role="img"
+            class="icon"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              d="M6 22q-.825 0-1.412-.587T4 20V10q0-.825.588-1.412T6 8h1V6q0-2.075 1.463-3.537T12 1t3.538 1.463T17 6v2h1q.825 0 1.413.588T20 10v10q0 .825-.587 1.413T18 22zm6-5q.825 0 1.413-.587T14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17M9 8h6V6q0-1.25-.875-2.125T12 3t-2.125.875T9 6z"
+            ></path>
+          </svg>
+          Lock Required
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="max-w-34 min-w-[140px]">
+          <button
+            type="button"
+            class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 flex-shrink-0 font-medium rounded-[4px] gap-x-2.5 px-3.5 py-2.5 ring-1 ring-inset ring-current text-orange-500 dark:text-orange-400 hover:bg-orange-50 disabled:bg-transparent dark:hover:bg-orange-950 dark:disabled:bg-transparent focus-visible:ring-2 focus-visible:ring-orange-500 dark:focus-visible:ring-orange-400 w-full flex justify-center items-center flex-col text-xs"
+          >
+            <!---->
+            <div class="text-sm font-medium">Lock</div>
+            <div>100 $ANYONE</div>
+            <!---->
+          </button>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="w-8"><!----><!----></div>
+      </td>
+    </tr>
+    <tr class="">
+      <!---->
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <span data-v-edae85ed="" class="monospace"
+          >8EE26AA77DC42B2647D0F58B38B659EEE2F7E203</span
+        >
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        -
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="flex items-center">
+          <span data-v-edae85ed="">-</span>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div
+          data-v-edae85ed=""
+          class="animate-pulse bg-gray-100 dark:bg-gray-800 rounded-md w-[6rem] h-8"
+        ></div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="relative flex gap-1 items-center">
+          <div data-v-edae85ed="">
+            <span data-v-edae85ed="">-</span
+            ><span
+              data-v-edae85ed=""
+              class="font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r dark:from-cyan-300 dark:to-cyan-600 from-cyan-500 to-cyan-600 text-[9px] leading-tight ml-1"
+              >$ANYONE</span
+            >
+          </div>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-6"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div
+                data-v-edae85ed=""
+                class="-mt-6 cursor-context-menu hover:text-[#24adc3]"
+              >
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="text-orange-600 dark:text-orange-500">
+          <svg
+            data-v-698fb3e5=""
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            aria-hidden="true"
+            role="img"
+            class="icon"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              d="M6 22q-.825 0-1.412-.587T4 20V10q0-.825.588-1.412T6 8h1V6q0-2.075 1.463-3.537T12 1t3.538 1.463T17 6v2h1q.825 0 1.413.588T20 10v10q0 .825-.587 1.413T18 22zm6-5q.825 0 1.413-.587T14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17M9 8h6V6q0-1.25-.875-2.125T12 3t-2.125.875T9 6z"
+            ></path>
+          </svg>
+          Lock Required
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="max-w-34 min-w-[140px]">
+          <button
+            type="button"
+            class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 flex-shrink-0 font-medium rounded-[4px] gap-x-2.5 px-3.5 py-2.5 ring-1 ring-inset ring-current text-orange-500 dark:text-orange-400 hover:bg-orange-50 disabled:bg-transparent dark:hover:bg-orange-950 dark:disabled:bg-transparent focus-visible:ring-2 focus-visible:ring-orange-500 dark:focus-visible:ring-orange-400 w-full flex justify-center items-center flex-col text-xs"
+          >
+            <!---->
+            <div class="text-sm font-medium">Lock</div>
+            <div>100 $ANYONE</div>
+            <!---->
+          </button>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="w-8"><!----><!----></div>
+      </td>
+    </tr>
+    <tr class="">
+      <!---->
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <span data-v-edae85ed="" class="monospace"
+          >21810327995FCD860C12D57CD284B42694E45578</span
+        >
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        -
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="flex items-center">
+          <span data-v-edae85ed="">-</span>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div
+          data-v-edae85ed=""
+          class="animate-pulse bg-gray-100 dark:bg-gray-800 rounded-md w-[6rem] h-8"
+        ></div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="relative flex gap-1 items-center">
+          <div data-v-edae85ed="">
+            <span data-v-edae85ed="">-</span
+            ><span
+              data-v-edae85ed=""
+              class="font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r dark:from-cyan-300 dark:to-cyan-600 from-cyan-500 to-cyan-600 text-[9px] leading-tight ml-1"
+              >$ANYONE</span
+            >
+          </div>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-8"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div
+                data-v-edae85ed=""
+                class="-mt-6 cursor-context-menu hover:text-[#24adc3]"
+              >
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="text-orange-600 dark:text-orange-500">
+          <svg
+            data-v-698fb3e5=""
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            aria-hidden="true"
+            role="img"
+            class="icon"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              d="M6 22q-.825 0-1.412-.587T4 20V10q0-.825.588-1.412T6 8h1V6q0-2.075 1.463-3.537T12 1t3.538 1.463T17 6v2h1q.825 0 1.413.588T20 10v10q0 .825-.587 1.413T18 22zm6-5q.825 0 1.413-.587T14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17M9 8h6V6q0-1.25-.875-2.125T12 3t-2.125.875T9 6z"
+            ></path>
+          </svg>
+          Lock Required
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="max-w-34 min-w-[140px]">
+          <button
+            type="button"
+            class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 flex-shrink-0 font-medium rounded-[4px] gap-x-2.5 px-3.5 py-2.5 ring-1 ring-inset ring-current text-orange-500 dark:text-orange-400 hover:bg-orange-50 disabled:bg-transparent dark:hover:bg-orange-950 dark:disabled:bg-transparent focus-visible:ring-2 focus-visible:ring-orange-500 dark:focus-visible:ring-orange-400 w-full flex justify-center items-center flex-col text-xs"
+          >
+            <!---->
+            <div class="text-sm font-medium">Lock</div>
+            <div>100 $ANYONE</div>
+            <!---->
+          </button>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="w-8"><!----><!----></div>
+      </td>
+    </tr>
+    <tr class="">
+      <!---->
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <span data-v-edae85ed="" class="monospace"
+          >7818809E75A0E02754E1F62BD9B89D4E8B4DBE85</span
+        >
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        -
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="flex items-center">
+          <span data-v-edae85ed="">-</span>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div
+          data-v-edae85ed=""
+          class="animate-pulse bg-gray-100 dark:bg-gray-800 rounded-md w-[6rem] h-8"
+        ></div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="relative flex gap-1 items-center">
+          <div data-v-edae85ed="">
+            <span data-v-edae85ed="">-</span
+            ><span
+              data-v-edae85ed=""
+              class="font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r dark:from-cyan-300 dark:to-cyan-600 from-cyan-500 to-cyan-600 text-[9px] leading-tight ml-1"
+              >$ANYONE</span
+            >
+          </div>
+          <div class="relative" data-headlessui-state="">
+            <div
+              class="inline-flex w-full"
+              role="button"
+              id="headlessui-popover-button-v-0-4-10"
+              aria-expanded="false"
+              data-headlessui-state=""
+            >
+              <div
+                data-v-edae85ed=""
+                class="-mt-6 cursor-context-menu hover:text-[#24adc3]"
+              >
+                <svg
+                  data-v-698fb3e5=""
+                  data-v-edae85ed=""
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  aria-hidden="true"
+                  role="img"
+                  class="icon"
+                  width="1em"
+                  height="1em"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M12 9v3.75m9-.75a9 9 0 1 1-18 0a9 9 0 0 1 18 0m-9 3.75h.008v.008H12z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <!----><!----><!---->
+          </div>
+          <div
+            hidden=""
+            style="
+              position: fixed;
+              height: 0px;
+              padding: 0px;
+              overflow: hidden;
+              clip: rect(0px, 0px, 0px, 0px);
+              white-space: nowrap;
+              border-width: 0px;
+              display: none;
+            "
+          ></div>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="text-green-600 dark:text-green-300">
+          <svg
+            data-v-698fb3e5=""
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            aria-hidden="true"
+            role="img"
+            class="icon"
+            width="1em"
+            height="1em"
+            viewBox="0 0 24 24"
+          >
+            <path
+              fill="currentColor"
+              d="M6 22q-.825 0-1.412-.587T4 20V10q0-.825.588-1.412T6 8h1V6q0-2.075 1.463-3.537T12 1t3.538 1.463T17 6v2h1q.825 0 1.413.588T20 10v10q0 .825-.587 1.413T18 22zm6-5q.825 0 1.413-.587T14 15t-.587-1.412T12 13t-1.412.588T10 15t.588 1.413T12 17M9 8h6V6q0-1.25-.875-2.125T12 3t-2.125.875T9 6z"
+            ></path>
+          </svg>
+          Locked
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div class="max-w-34 min-w-[140px]">
+          <button
+            type="button"
+            class="focus:outline-none disabled:cursor-not-allowed disabled:opacity-75 flex-shrink-0 font-medium rounded-[4px] text-base gap-x-2.5 px-3.5 py-2.5 shadow-sm text-white dark:text-gray-900 bg-green-500 hover:bg-green-600 disabled:bg-green-500 dark:bg-green-400 dark:hover:bg-green-500 dark:disabled:bg-green-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-500 dark:focus-visible:outline-green-400 w-full flex justify-center items-center"
+          >
+            <!----><span class="">Claim Now</span
+            ><!---->
+          </button>
+        </div>
+      </td>
+      <td
+        class="whitespace-nowrap min-h-11 pl-4 max-w-sm truncate p-2 text-cyan-900 dark:text-cyan-100 text-sm"
+      >
+        <div data-v-edae85ed="" class="w-8">
+          <!---->
+          <div
+            data-v-edae85ed=""
+            data-headlessui-state=""
+            class="relative inline-flex text-left rtl:text-right"
+          >
+            <div
+              disabled="false"
+              id="headlessui-menu-button-v-0-4-12"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              data-headlessui-state=""
+              class="inline-flex w-full"
+              role="button"
+            >
+              <button
+                data-v-edae85ed=""
+                type="button"
+                class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 flex-shrink-0 justify-center font-medium rounded-[4px] text-sm gap-x-1.5 p-1.5 text-gray-700 dark:text-gray-200 hover:text-gray-900 dark:hover:text-white hover:bg-gray-50 dark:hover:bg-gray-800 focus-visible:ring-inset focus-visible:ring-2 focus-visible:ring-primary-500 dark:focus-visible:ring-primary-400 inline-flex items-center"
+              >
+                <span
+                  class="i-heroicons-ellipsis-horizontal-20-solid flex-shrink-0 h-5 w-5"
+                  aria-hidden="true"
+                ></span
+                ><!----><!---->
+              </button>
+            </div>
+            <!---->
+          </div>
+        </div>
+      </td>
+    </tr>
+  </tbody>
+</table>
